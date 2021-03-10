@@ -5,4 +5,8 @@ Winter Weather Precipitation Type is an ensemble forecast for precipitation type
 
 ### Data
 Precipitation type forecast is calculated from ECMWF's model-level data with calculation formulas that are developed in FMI.
-Data is available in gridded format as well as point forecast for any location in the European domine
+Data is available in gridded format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 240h and update is twice a day
+
+
+### Data availability
+To get data for your use, you need an ApiKey.
