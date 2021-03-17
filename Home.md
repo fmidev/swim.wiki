@@ -1,12 +1,18 @@
 # FMI Winter Weather
 ## Precipitation Type ensemble forecast information definition
 ### General
-Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe area at the surface level. It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. Ensemble forecast has 6 classes for precipitation: snow (solid), sleet (solid and liquid), rain (liquid), drizzle (liquid, small droplets), freezing drizzle  (liquid, small drops, below freezing point) and freezing rain (liquid, below freezing point). The probability of precipitation is expressed as a percentage
+Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe area at the surface level. It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. 
 
 ### Data
 Precipitation type forecast is calculated from ECMWF's model-level data with calculation formulas that are developed in FMI.
-Data is available in gridded format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 120h and update is twice a day
-
+Data is available in gridded format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 120h and update is twice a day.
 
 ### Data availability
-To get data for your use, you need an ApiKey.
+To get data for your use, you need an ApiKey. ApiKey is available by contacting ilmailu@fmi.fi and concluding an agreement with FMI.
+Detailed instructions how to get data is available in FMI GitHug 
+https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download
+
+### Parameters
+Ensemble forecast has 6 classes for precipitation: snow (solid), sleet (solid and liquid), rain (liquid), drizzle (liquid, small droplets), freezing drizzle  (liquid, small drops, below freezing point) and freezing rain (liquid, below freezing point). The probability of precipitation is expressed as a percentage
+
+
