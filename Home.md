@@ -15,11 +15,11 @@ https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download
 ### Parameters
 Ensemble forecast has 6 classes for precipitation: 
 * snow (solid) 
-sleet (solid and liquid)
-rain (liquid) 
-drizzle (liquid, small droplets)
-freezing drizzle (liquid, small drops, below freezing point)
-freezing rain (liquid, below freezing point)
+* sleet (solid and liquid)
+* rain (liquid) 
+* drizzle (liquid, small droplets)
+* freezing drizzle (liquid, small drops, below freezing point)
+* freezing rain (liquid, below freezing point)
 
 The probability of precipitation is expressed as a percentage
 
