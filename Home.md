@@ -1,5 +1,15 @@
 # FMI Winter Weather
-## Precipitation Type ensemble forecast information definition
+## Precipitation Type ensemble forecast 
+
+| --- | --- |
+| Document Name | **Product Description Document for Precipitation type ensemble forecast** |
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Precipitation Type ensemble forecast in aeronautical context |
+| Document Provider | FMI |
+| Document Version and Date | V.0.1, March 2021 |
+| Associated Documents | Product Technical Document,Product Training Document |
+
+
+
 ### General
 Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe area at the surface level. It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. 
 
