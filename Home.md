@@ -7,7 +7,7 @@
 | Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Precipitation Type ensemble forecast in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V 0.1, March 2021 |
-| Associated Documents | Product Technical Document,Product Training Document |
+| Associated Documents | Technical Document for Winter Weather Precipitation Type Ensemble Forecast |
 
 
 
