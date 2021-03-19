@@ -10,6 +10,7 @@
 | Associated Documents | Product Technical Document,Product Training Document |
 
 
+
 | Information category | Description |
 | --- | --- |
 | Product Name | **Precipitation Type Ensemble Forecast** |
@@ -35,6 +36,11 @@ Through providing a single view of Precipitation Type Ensemble Forecast across E
 | freezing drizzle | liquid, small drops, below freezing point |
 | freezing rain | liquid, below freezing point |
 
+### 3. Product Audience and Users
+Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to wintery weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow; enhancing predictability.
+
+### 4. Product Coverage
+
 
 
 
@@ -45,25 +51,17 @@ It is post-processed information from ECMWF input data and it is intended to air
 Precipitation type forecast is calculated from ECMWF's model-level data with calculation formulas that are developed in FMI.
 Data is available in gridded (GRIB2) format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 120h and update is twice a day.
 
-### 3. Product Audience and Users
+
 
 
 To get data for your use, you need an ApiKey. ApiKey is available by contacting ilmailu@fmi.fi and concluding an agreement with FMI.
 Detailed instructions how to get data is available in FMI GitHug 
 https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download
 
-### 4. Product Coverage
+
 ### 5. Product Data Source
 ### 6. Product Examples
 
-Ensemble forecast has 6 classes for precipitation: 
-* 
-* sleet (solid and liquid)
-* 
-* 
-* 
-* 
 
-The probability of precipitation is expressed as a percentage
 
 
