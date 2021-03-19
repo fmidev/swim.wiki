@@ -20,18 +20,31 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe area at the surface level. It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. 
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe domain at the surface level. It don't only give the probability of precipitation, it also gives the probability of the typy of the precipitation.  
+This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
-### Data
+### 2. Purpose/Intended Use of the Product and Recommendations
+
+
+
+It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. 
+
+
+
 Precipitation type forecast is calculated from ECMWF's model-level data with calculation formulas that are developed in FMI.
 Data is available in gridded (GRIB2) format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 120h and update is twice a day.
 
-### Data availability
+### 3. Product Audience and Users
+
+
 To get data for your use, you need an ApiKey. ApiKey is available by contacting ilmailu@fmi.fi and concluding an agreement with FMI.
 Detailed instructions how to get data is available in FMI GitHug 
 https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download
 
-### Parameters
+### 4. Product Coverage
+### 5. Product Data Source
+### 6. Product Examples
+
 Ensemble forecast has 6 classes for precipitation: 
 * snow (solid) 
 * sleet (solid and liquid)
