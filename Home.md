@@ -40,27 +40,21 @@ Through providing a single view of Precipitation Type Ensemble Forecast across E
 Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to wintery weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow; enhancing predictability.
 
 ### 4. Product Coverage
-
-
-
-
-It is post-processed information from ECMWF input data and it is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for Winter weather conditions. 
-
-
-
-Precipitation type forecast is calculated from ECMWF's model-level data with calculation formulas that are developed in FMI.
-Data is available in gridded (GRIB2) format as well as point forecast for any location in the European domine. Precipitation Type-forecast time step is 3h, length of the forecast is 120h and update is twice a day.
-
-
-
-
-To get data for your use, you need an ApiKey. ApiKey is available by contacting ilmailu@fmi.fi and concluding an agreement with FMI.
-Detailed instructions how to get data is available in FMI GitHug 
-https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download
-
+#### **Area - Domain and Horizontal resolution**
+The product covers the area between xx.xx°N to xx.xx°N, xx.xx°W to xx.xx°E, with a horizontal resolution of 0.xxxx° x 0.xxxx°. This includes Europe and Part of North Atlantic and northern Africa. The exact covered is illustrated in Figure 1.
+#### **Timesteps**
+Precipitation Type -forecast time step is 3 hours, length of the forecast is 120 hours and forecast will update twice a day.
 
 ### 5. Product Data Source
+Precipitation Type Ensemble Forecast is post-processed information from ECMWF's model-level data. The FMI has developed the equations needed for post processing over the years.
+
 ### 6. Product Examples
+Examples of a forecast from the product is shown in Figure 2 and Figure 3
+
+
+
+
+
 
 
 
