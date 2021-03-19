@@ -51,6 +51,12 @@ Precipitation Type Ensemble Forecast is post-processed information from ECMWF's 
 ### 6. Product Examples
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
+Figure 2. Map example of a Precipitation Type Ensemble Forecast (rain and snow)
+![](https://user-images.githubusercontent.com/79456363/111767526-82cc1800-88af-11eb-8f32-af8021f3f58f.jpg)
+
+
+Figure 3. Point forecast example of a Precipitation Type Ensemble Forecast
+
 
 
 
