@@ -56,8 +56,7 @@ Figure 2. Map example of a Precipitation Type Ensemble Forecast (rain and snow)
 
 
 Figure 3. Point forecast example of a Precipitation Type Ensemble Forecast
-
-
+![Poin forecast example](https://user-images.githubusercontent.com/79456363/111771138-fbcd6e80-88b3-11eb-8f7f-00a1517beba4.jpg)
 
 
 
