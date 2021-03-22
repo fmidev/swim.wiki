@@ -49,7 +49,7 @@ The product covers the area between 22.00° N to 70.00° N and 25.00° W to 45.0
 
 Figure 1. The data coverage area
 #### **Timesteps**
-Precipitation Type -forecast time step is 3 hours, length of the forecast is 120 hours and forecast will update twice a day.
+Precipitation Type -forecast time step is three hours, length of the forecast is 120 hours and forecast will update twice a day.
 
 ### 5. Product Data Source
 Precipitation Type Ensemble Forecast is post-processed information from ECMWF's model-level data. The FMI has developed the equations needed for post processing over the years.
