@@ -1,5 +1,6 @@
 # FMI Winter Weather
-## Precipitation Type ensemble forecast 
+# Precipitation Type ensemble forecast 
+## Product Description Document
 
 | Information category | Description |
 | --- | --- |
@@ -59,11 +60,43 @@ Figure 3. Point forecast example of a Precipitation Type Ensemble Forecast
 ![Poin forecast example](https://user-images.githubusercontent.com/79456363/111771138-fbcd6e80-88b3-11eb-8f7f-00a1517beba4.jpg)
 
 
+## Product Technical Document 
+
+| Information category | Description |
+| --- | --- |
+| Document Name | **Technical Document for Winter Weather Precipitation Type Ensemble Forecast** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Precipitation Type Ensemble Forecast in some working platforms |
+| Document Targeted Readers | Technical IT services or users that will do the installation of the system |
+| Document Provider | FMI |
+| Document Version and Date | V.01 2021-03-31 |
+| Associated Documents | Product Description Document for Precipitation Type Ensemble Forecast |
+
+| Information category | Description |
+| --- | --- |
+| Product Name | **Precipitation Type Ensemble Forecast** |
+| Product Development Project | SESAR-IP068 |
+| Product Application Domain | Weather Hazard for Aviation |
+| Product Status | Forecast |
+| Product Consolidator | FMI |
+| Product Feedback and Contact | ilmailu@fmi.fi |
 
 
+### 1. Product Summary 
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe domain at the surface level. It don't only give the probability of precipitation, it also gives the probability of the typy of the precipitation.  
+This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
+### 2. Product Filenames, Attributes, File Sizes and Frequencies
+	This section gives all information needed to add the product in an existing platforms (expected length is 10-20 lines).
 
+### 3. Product Formats and Conventions
+	This section gives all information about data and file for their formats and conventions (expected length is 10-20 lines).
 
+### 4. Product Availability, History and Evolutions
+	This section gives a summary of past, present and future changes in the product (expected length is 5-10 lines).
 
+### 5. Product Access (and Archive ?)
+	This section gives all needed information for access and archive of the product (expected length is 5-10 lines).
 
-
+### 6. Product Related Documents and References - onko olemassa?
+	This section gives a list of documents and references (expected length is 5-10 lines).
+	
