@@ -42,7 +42,10 @@ Winterly weather can be a show blocker in airport activities. It is important fo
 
 ### 4. Product Coverage
 #### **Area - Domain and Horizontal resolution**
-The product covers the area between xx.xx°N to xx.xx°N, xx.xx°W to xx.xx°E, with a horizontal resolution of 0.xxxx° x 0.xxxx°. This includes Europe and Part of North Atlantic and northern Africa. The exact covered is illustrated in Figure 1.
+The product covers the area between 22.00° N to 70.00° N and 25.00° W to 45.00° E, with a horizontal resolution 16 km x 16 km. This includes Europe and Part of North Atlantic and northern Africa. The area coverage is illustrated in Figure 1.
+
+Figure 1. The data coverage area
+
 #### **Timesteps**
 Precipitation Type -forecast time step is 3 hours, length of the forecast is 120 hours and forecast will update twice a day.
 
