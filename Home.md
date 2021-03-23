@@ -1,5 +1,5 @@
 # FMI Winter Weather
-# Precipitation Type ensemble forecast 
+# Precipitation Type Ensemble Forecast 
 ## Product Description Document
 
 | Information category | Description |
