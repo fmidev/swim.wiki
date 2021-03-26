@@ -98,6 +98,7 @@ This product is easy to interpret for the users across European Airport maintena
 
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
 
+* Access URL for the product: https://data.fmi.fi/fmi-apikey/<APIKEY>/download?producer=wwi&timestep=data&param=ProbabilityOfPrecFormDrizzle,ProbabilityOfPrecFormRain,ProbabilityOfPrecFormSleet,ProbabilityOfPrecFormSnow,ProbabilityOfPrecFormFreezingDrizzle,ProbabilityOfPrecFormFreezingRain&format=GRIB2
 * Approximate file size 80MB per model run. 
 * The model run is updated twice per day, at 00 UTC and 12 UTC.
 ** The forecast will become available at approximately 09 and 21 EEST.
@@ -109,13 +110,13 @@ This product is easy to interpret for the users across European Airport maintena
 * TBD/STU: parametriasian selvittäminen (kutsun newbase-parametrit ovat mitä grib2:na?)
 
 ### 4. Product Availability, History and Evolutions
-	This section gives a summary of past, present and future changes in the product (expected length is 5-10 lines).
 
 * Tämä kysyttävä STU:sta
 
-### 5. Product Access (and Archive ?)
+### 5. Product Access and Archive
 
 * The products will be available to SWIM end consumer users to collect at any time. The files collected will always be the current file; that is the latest file to be available successfully at the endpoint.
+* Users will need to request an API key to access the data (TBA: mistä?).
 * Previous eight model runs are available for access. These can be requested by using the [origintime](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download#origintime) request parameter.
 
 ### 6. Product Related Documents and References - onko olemassa?
