@@ -122,4 +122,5 @@ This product is easy to interpret for the users across European Airport maintena
 
 ### 6. Product Related Documents and References - onko olemassa?
 	This section gives a list of documents and references (expected length is 5-10 lines).
-	
+
+* [Full documentation for download service API](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download)
