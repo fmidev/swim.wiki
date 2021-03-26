@@ -98,7 +98,7 @@ This product is easy to interpret for the users across European Airport maintena
 
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
 
-* Access URL for the product: https://data.fmi.fi/fmi-apikey/<APIKEY>/download?producer=wwi&timestep=data&param=ProbabilityOfPrecFormDrizzle,ProbabilityOfPrecFormRain,ProbabilityOfPrecFormSleet,ProbabilityOfPrecFormSnow,ProbabilityOfPrecFormFreezingDrizzle,ProbabilityOfPrecFormFreezingRain&format=GRIB2
+* Access URL for the product: [https://data.fmi.fi/fmi-apikey/<APIKEY>/download?producer=wwi&timestep=data&param=ProbabilityOfPrecFormDrizzle,ProbabilityOfPrecFormRain,ProbabilityOfPrecFormSleet,ProbabilityOfPrecFormSnow,ProbabilityOfPrecFormFreezingDrizzle,ProbabilityOfPrecFormFreezingRain&format=GRIB2](https://data.fmi.fi/fmi-apikey/<APIKEY>/download?producer=wwi&timestep=data&param=ProbabilityOfPrecFormDrizzle,ProbabilityOfPrecFormRain,ProbabilityOfPrecFormSleet,ProbabilityOfPrecFormSnow,ProbabilityOfPrecFormFreezingDrizzle,ProbabilityOfPrecFormFreezingRain&format=GRIB2)
 * Approximate file size 80MB per model run. 
 * The model run is updated twice per day, at 00 UTC and 12 UTC.
 ** The forecast will become available at approximately 09 and 21 EEST.
