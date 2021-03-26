@@ -99,8 +99,13 @@ This product is easy to interpret for the users across European Airport maintena
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
 	This section gives all information needed to add the product in an existing platforms (expected length is 10-20 lines).
 
+* Approximate file size 80MB per model run. 
+* The model run is updated twice per day, at 00 UTC and 12 UTC.
+
 ### 3. Product Formats and Conventions
 	This section gives all information about data and file for their formats and conventions (expected length is 10-20 lines).
+
+* Format is GRIB2
 
 ### 4. Product Availability, History and Evolutions
 	This section gives a summary of past, present and future changes in the product (expected length is 5-10 lines).
