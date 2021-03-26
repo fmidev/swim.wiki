@@ -97,17 +97,16 @@ Finland is famous of its capability to operate airports without breaks due to we
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
-	This section gives all information needed to add the product in an existing platforms (expected length is 10-20 lines).
 
 * Approximate file size 80MB per model run. 
 * The model run is updated twice per day, at 00 UTC and 12 UTC.
 ** The forecast will become available at approximately 09 and 21 EEST.
 
 ### 3. Product Formats and Conventions
-	This section gives all information about data and file for their formats and conventions (expected length is 10-20 lines).
 
 * Format is GRIB2
 * There are 41 timesteps at 3h interval.
+* TBD/STU: parametriasian selvittäminen (kutsun newbase-parametrit ovat mitä grib2:na?)
 
 ### 4. Product Availability, History and Evolutions
 	This section gives a summary of past, present and future changes in the product (expected length is 5-10 lines).
@@ -115,12 +114,10 @@ This product is easy to interpret for the users across European Airport maintena
 * Tämä kysyttävä STU:sta
 
 ### 5. Product Access (and Archive ?)
-	This section gives all needed information for access and archive of the product (expected length is 5-10 lines).
 
 * The products will be available to SWIM end consumer users to collect at any time. The files collected will always be the current file; that is the latest file to be available successfully at the endpoint.
 * Previous eight model runs are available for access. These can be requested by using the [origintime](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download#origintime) request parameter.
 
 ### 6. Product Related Documents and References - onko olemassa?
-	This section gives a list of documents and references (expected length is 5-10 lines).
 
 * [Full documentation for download service API](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download)
