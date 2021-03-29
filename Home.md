@@ -107,11 +107,10 @@ This product is easy to interpret for the users across European Airport maintena
 
 * Format is GRIB2
 * There are 41 timesteps at 3h interval.
-* TBD/STU: parametriasian selvittäminen (kutsun newbase-parametrit ovat mitä grib2:na?)
 
 ### 4. Product Availability, History and Evolutions
 
-* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) postprocessing software.
+* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) postprocessing software. Note: these parameters do not have a GRIB2 id match.
 
 ### 5. Product Access and Archive
 
