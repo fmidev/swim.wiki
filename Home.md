@@ -111,7 +111,7 @@ This product is easy to interpret for the users across European Airport maintena
 
 ### 4. Product Availability, History and Evolutions
 
-* Tämä kysyttävä STU:sta
+* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) postprocessing software.
 
 ### 5. Product Access and Archive
 
