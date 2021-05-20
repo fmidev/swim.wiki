@@ -115,7 +115,7 @@ This product is easy to interpret for the users across European Airport maintena
 ### 5. Product Access and Archive
 
 * The products will be available to SWIM end consumer users to collect at any time. The files collected will always be the current file; that is the latest file to be available successfully at the endpoint.
-* Users will need to request an API key to access the data (TBA: mistä?).
+* Users will need to request an API key to access the data by requesting access to the service: send an e-mail to ilmailu@fmi.fi
 * Previous eight model runs are available for access. These can be requested by using the [origintime](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download#origintime) request parameter.
 
 ### 6. Product Related Documents and References - onko olemassa?
