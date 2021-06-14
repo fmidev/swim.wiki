@@ -4,16 +4,16 @@
 | Information category | Description |
 | --- | --- |
 | Document Name | **Product Description Document for Precipitation Type Ensemble Forecast** |
-| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Precipitation Type ensemble forecast in aeronautical context |
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopter operators in aeronautical context |
 | Document Provider | FMI |
-| Document Version and Date | V. 01 2021-03-31 |
-| Associated Documents | Technical Document for Winter Weather Precipitation Type Ensemble Forecast |
+| Document Version and Date | V. 01 2021-06-15 |
+| Associated Documents | Technical Document for Winter Weather forecast for general aviation and helicopter operators |
 
 
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Precipitation Type Ensemble Forecast** |
+| Product Name | **Winter Weather Index for General Aviation and Helicopter Operators** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -21,7 +21,7 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Precipitation Type, is an ensemble forecast for precipitation type over Europe at the surface level. In addition to the probability of precipitation, it also includes forecasts on the probability of the type of the precipitation.
+Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for General Aviation and Helicopter Operators, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters. 
 
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
