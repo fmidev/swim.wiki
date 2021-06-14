@@ -26,7 +26,7 @@ Finland is famous for its capability to operate airports throughout the year wit
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 120 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid, indicating the severity of icing for general aviation and helicopters. 
+Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 120 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of icing for general aviation and helicopters. 
 The effecting conditions for icing are described below
 * Precipitation type
 * Snowfall intensity
@@ -46,10 +46,10 @@ The product covers the area between 22.00° N to 70.00° N and 25.00° W to 45.0
 
 Figure 1. The data coverage area
 #### **Timesteps**
-Precipitation Type -forecast time step is three hours, length of the forecast is 120 hours and forecast will update twice a day.
+Winter Weather Index -forecast time step is one hour, length of the forecast is 168 hours and forecast will update twice a day.
 
 ### 5. Product Data Source
-Precipitation Type Ensemble Forecast is post-processed information from ECMWF's model-level data. The FMI has developed the equations needed for post processing over the years.
+Winter Weather Index Forecast is post-processed information from ECMWF's model data. The FMI has developed the equations needed for post processing over the years.
 
 ### 6. Product Examples
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
@@ -57,14 +57,13 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 ![](https://user-images.githubusercontent.com/79456363/111767526-82cc1800-88af-11eb-8f32-af8021f3f58f.jpg)
 
-Figure 2. Map example of a Precipitation Type Ensemble Forecast (rain and snow)
-
+Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopter Forecast
 
 
 
 ![Poin forecast example](https://user-images.githubusercontent.com/79456363/111771138-fbcd6e80-88b3-11eb-8f7f-00a1517beba4.jpg)
 
-Figure 3. Point forecast example of a Precipitation Type Ensemble Forecast
+Figure 3. Point forecast example of a Winter Weather Index for General Aviation and Helicopter Forecast
 
 
 ## Product Technical Document 
