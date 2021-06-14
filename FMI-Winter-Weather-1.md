@@ -26,16 +26,13 @@ Finland is famous for its capability to operate airports throughout the year wit
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Precipitation Type Ensemble Forecast across Europe, the product is intended to allow user to identify areas of different kind precipitation types and the probability of those types. It is also possible to get forecast only to a single point like an airport. The product consists of a set of six precipitation type forecasts and validity times ranging from 0 out to 120 hours ahed. Each forecast consists of numerical values arranged on a regular latitude/longitude grid, indicating the probability of the precipitation in percentage. The precipitation type classes are described in the table below
-
-| Type | Form |
-| --- | --- |
-| snow | solid |
-| sleet | solid and liquid | 
-| rain | liquid |
-| drizzle | liquid, small droplets |
-| freezing drizzle | liquid, small drops, below freezing point |
-| freezing rain | liquid, below freezing point |
+Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 120 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid, indicating the severity of icing for general aviation and helicopters. 
+The effecting conditions for icing are described below
+* Precipitation type
+* Snowfall intensity
+* Freezing rain intensity
+* Visibility
+* Cloud base
 
 ### 3. Product Audience and Users
 Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to wintery weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow, enhancing predictability.
