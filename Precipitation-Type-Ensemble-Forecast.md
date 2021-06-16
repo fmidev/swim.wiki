@@ -13,7 +13,7 @@
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Precipitation Type Ensemble Forecast over an area** |
+| Product Name | **Precipitation Type Ensemble Forecast** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -83,7 +83,7 @@ Figure 3. Point forecast example of a Precipitation Type Ensemble Forecast
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Precipitation Type Ensemble Forecast to a point** |
+| Product Name | **Precipitation Type Ensemble Forecast** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
