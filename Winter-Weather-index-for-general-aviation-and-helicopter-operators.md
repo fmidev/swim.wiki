@@ -1,4 +1,4 @@
-#  Winter Weather index for general aviation and helicopter operators 
+
 ## Product Description Document
 
 | Information category | Description |
