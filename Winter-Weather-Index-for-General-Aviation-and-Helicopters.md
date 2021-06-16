@@ -3,7 +3,7 @@
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters Over an area** |
+| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters** |
 | Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopters in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
@@ -87,12 +87,14 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 
 ### 1. Product Summary 
-Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Precipitation Type is an ensemble forecast for precipitation type over the Europe domain at the surface level. It don't only give the probability of precipitation, it also gives the probability of the typy of the precipitation.  
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for General Aviation and Helicopters is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters.
+  
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
 
-* Access URL for the product: https://data.fmi.fi/fmi-apikey/APIKEY/download?producer=wwi&timestep=data&param=ProbabilityOfPrecFormDrizzle,ProbabilityOfPrecFormRain,ProbabilityOfPrecFormSleet,ProbabilityOfPrecFormSnow,ProbabilityOfPrecFormFreezingDrizzle,ProbabilityOfPrecFormFreezingRain&format=GRIB2
+* Access URL for the product over on area forecast: https://data.fmi.fi/fmi-apikey/APIKEY/download?producer=wwi&timestep=data&param=TopLinkIndex3&format=GRIB2
+* Access URL for the product to a point forecast: https://data.fmi.fi/fmi-apikey/APIKEY/timeseries?producer=wwi&param=TopLinkIndex3,latitude,longitude,utctime&latlon=62,24&format=json&timestep=data&starttime=data&endtime=data
 * Approximate file size 80MB per model run. 
 * The model run is updated twice per day, at 00 UTC and 12 UTC.
 ** The forecast will become available at approximately 09 and 21 EEST.
@@ -100,7 +102,7 @@ This product is easy to interpret for the users across European Airport maintena
 ### 3. Product Formats and Conventions
 
 * Format is GRIB2
-* There are 41 timesteps at 3h interval.
+* There are 168 timesteps at 1h interval.
 
 ### 4. Product Availability, History and Evolutions
 
