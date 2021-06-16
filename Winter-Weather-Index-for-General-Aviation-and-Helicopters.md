@@ -3,7 +3,7 @@
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters** |
+| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters Over an area** |
 | Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopters in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
@@ -62,23 +62,23 @@ Figure 2. Map example of a Winter Weather Index for General Aviation and Helicop
 
 ![image](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
 
-Figure 3. Point forecast example of a Winter Weather Index for General Aviation and Helicopters Forecast
+Figure 3. Point forecast example of a Winter Weather Index 
 
 
 ## Product Technical Document 
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Technical Document for Winter Weather Precipitation Type Ensemble Forecast** |
-| Document Objectives | This document provides the information needed to set-up the integration of the Precipitation Type Ensemble Forecast in some working platforms |
+| Document Name | **Technical Document for Winter Weather Index for General Aviation and Helicopters** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for General Aviation and Helicopters in some working platforms |
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
-| Document Version and Date | V.01 2021-03-31 |
-| Associated Documents | Product Description Document for Precipitation Type Ensemble Forecast |
+| Document Version and Date | V.01 2021-06-15|
+| Associated Documents | Product Description Document for Winter Weather Index for General Aviation and Helicopters |
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Precipitation Type Ensemble Forecast** |
+| Product Name | **Winter Weather Index for General Aviation and Helicopters** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
