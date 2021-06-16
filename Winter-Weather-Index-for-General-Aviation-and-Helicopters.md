@@ -3,11 +3,11 @@
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Product Description Document for Precipitation Type Ensemble Forecast** |
-| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopter operators in aeronautical context |
+| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters** |
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopters in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
-| Associated Documents | Technical Document for Winter Weather forecast for general aviation and helicopter operators |
+| Associated Documents | Technical Document for Winter Weather Index for general aviation and helicopters |
 
 
 
