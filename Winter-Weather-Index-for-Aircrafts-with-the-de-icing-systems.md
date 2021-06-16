@@ -2,7 +2,7 @@
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Product Description Document for Winter Weather Index for Aircrafts with the de icing systems** |
+| Document Name | **Product Description Document for Winter Weather Index for Aircrafts with the de-icing systems** |
 | Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for aviation (airplanes with the de-icing systems)|
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
