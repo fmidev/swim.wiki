@@ -7,13 +7,13 @@
 | Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopters in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
-| Associated Documents | Technical Document for Winter Weather Index for general aviation and helicopters |
+| Associated Documents | Technical Document for Winter Weather Index for General Aviation and Helicopters |
 
 
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Index for General Aviation and Helicopter Operators** |
+| Product Name | **Winter Weather Index for General Aviation and Helicopters** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -21,12 +21,12 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for General Aviation and Helicopter Operators, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters. 
+Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for General Aviation and Helicopters, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters. 
 
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 120 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of icing for general aviation and helicopters. 
+Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 168 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of icing for general aviation and helicopters. 
 The effecting conditions for icing are described below
 * Precipitation type
 * Snowfall intensity
@@ -35,7 +35,7 @@ The effecting conditions for icing are described below
 * Cloud base
 
 ### 3. Product Audience and Users
-Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to wintery weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow, enhancing predictability.
+Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to icing weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow, enhancing predictability.
 
 ### 4. Product Coverage
 #### **Area - Domain and Horizontal resolution**
