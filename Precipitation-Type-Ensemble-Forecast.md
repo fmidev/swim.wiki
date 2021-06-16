@@ -1,4 +1,4 @@
-#  Precipitation Type Ensemble Forecast 
+
 ## Product Description Document
 
 | Information category | Description |
