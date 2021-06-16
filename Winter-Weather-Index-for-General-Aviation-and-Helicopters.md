@@ -60,6 +60,7 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopters Forecast
 
 
+![image](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
 
 Figure 3. Point forecast example of a Winter Weather Index for General Aviation and Helicopters Forecast
 
