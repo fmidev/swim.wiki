@@ -55,13 +55,10 @@ Winter Weather Index Forecast is post-processed information from ECMWF's model d
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 
-![](https://user-images.githubusercontent.com/79456363/111767526-82cc1800-88af-11eb-8f32-af8021f3f58f.jpg)
-
+![WW Index over an area](https://user-images.githubusercontent.com/79456363/122206091-a6503000-cea9-11eb-9730-528354e73a98.png)
 Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopters Forecast
 
 
-
-![Poin forecast example](https://user-images.githubusercontent.com/79456363/111771138-fbcd6e80-88b3-11eb-8f7f-00a1517beba4.jpg)
 
 Figure 3. Point forecast example of a Winter Weather Index for General Aviation and Helicopters Forecast
 
