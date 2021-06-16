@@ -56,6 +56,7 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 
 ![WW Index over an area](https://user-images.githubusercontent.com/79456363/122206091-a6503000-cea9-11eb-9730-528354e73a98.png)
+
 Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopters Forecast
 
 
