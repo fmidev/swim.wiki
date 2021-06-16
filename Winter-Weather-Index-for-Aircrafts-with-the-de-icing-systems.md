@@ -56,7 +56,7 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 ![WW Index over an area](https://user-images.githubusercontent.com/79456363/122206091-a6503000-cea9-11eb-9730-528354e73a98.png)
 
-Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopters Forecast
+Figure 2. Map example of a Winter Weather Index for Aircrafts with the de icing systems 
 
 
 ![image](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
@@ -68,8 +68,8 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Technical Document for Winter Weather Index for General Aviation and Helicopters** |
-| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for General Aviation and Helicopters in some working platforms |
+| Document Name | **Technical Document for Winter Weather Index for Aircrafts with the de icing systems** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for Aircrafts with the de icing systems in some working platforms |
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
 | Document Version and Date | V.01 2021-06-15|
@@ -77,7 +77,7 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Index for General Aviation and Helicopters** |
+| Product Name | **Winter Weather Index for Aircrafts with the de icing systems** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -86,7 +86,7 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 
 ### 1. Product Summary 
-Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for General Aviation and Helicopters is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters.
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for Aircrafts with the de icing systems is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de icing systems.
   
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
