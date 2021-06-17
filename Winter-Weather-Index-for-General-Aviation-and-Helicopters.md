@@ -74,7 +74,7 @@ Figure 3. Point forecast example of a Winter Weather Index
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
 | Document Version and Date | V.01 2021-06-15|
-| Associated Documents | Product Description Document for Winter Weather Index for General Aviation and Helicopters |
+| Associated Documents | Product Description Document for Winter Weather Index for Aircrafts with the de‐icing systems |
 
 | Information category | Description |
 | --- | --- |
