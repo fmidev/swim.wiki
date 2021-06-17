@@ -4,7 +4,7 @@
 | Information category | Description |
 | --- | --- |
 | Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters** |
-| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for general aviation and helicopters in aeronautical context |
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter Weather Index forecast for general aviation and helicopters in aeronautical context |
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
 | Associated Documents | Technical Document for Winter Weather Index for General Aviation and Helicopters |
@@ -102,11 +102,11 @@ This product is easy to interpret for the users across European Airport maintena
 ### 3. Product Formats and Conventions
 
 * Format is GRIB2
-* There are 168 timesteps at 1h interval.
+* There are 168 time steps at 1h interval.
 
 ### 4. Product Availability, History and Evolutions
 
-* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) postprocessing software. Note: these parameters do not have a GRIB2 id match.
+* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) post processing software. Note: these parameters do not have a GRIB2 id match.
 
 ### 5. Product Access and Archive
 
