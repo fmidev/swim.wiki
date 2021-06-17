@@ -113,6 +113,6 @@ This product is easy to interpret for the users across European Airport maintena
 * Users will need to request an API key to access the data by requesting access to the service: send an e-mail to ilmailu@fmi.fi
 * Previous eight model runs are available for access. These can be requested by using the [origintime](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download#origintime) request parameter.
 
-### 6. Product Related Documents and References - onko olemassa?
+### 6. Product Related Documents and References 
 
 * [Full documentation for download service API](https://github.com/fmidev/smartmet-plugin-download/wiki/SmartMet-plugin-download)
