@@ -2,13 +2,13 @@
 
 FMI Winter Weather products are SWIM products that are developed in SDM program for aviation services.
 
-### Precipitation Type Ensemble Forecast
+### [Precipitation Type Ensemble Forecast](https://github.com/fmidev/swim/wiki/Precipitation-Type-Ensemble-Forecast)
 Winter Weather Precipitation Type, is an ensemble forecast for precipitation type over Europe at the surface level. In addition to the probability of precipitation, it also includes forecasts on the probability of the type of the precipitation.
 
 
-### Winter Weather Index for Aircrafts with the de‐icing systems
+### [Winter Weather Index for Aircrafts with the de‐icing systems](https://github.com/fmidev/swim/wiki/Winter-Weather-Index-for-Aircrafts-with-the-de%E2%80%90icing-systems)
 Winter Weather Index for Aircrafts with the de-icing systems, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de-icing systems.
 
 
-### Winter Weather Index for General Aviation and Helicopters
+### [Winter Weather Index for General Aviation and Helicopters](https://github.com/fmidev/swim/wiki/Winter-Weather-Index-for-General-Aviation-and-Helicopters)
 Winter Weather Index for General Aviation and Helicopters, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters.
