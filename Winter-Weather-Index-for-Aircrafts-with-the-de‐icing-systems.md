@@ -3,7 +3,7 @@
 | Information category | Description |
 | --- | --- |
 | Document Name | **Product Description Document for Winter Weather Index for Aircrafts with the de-icing systems** |
-| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter weather Index forecast for aviation (airplanes with the de-icing systems)|
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter Weather Index for Aircrafts with the de-icing systems|
 | Document Provider | FMI |
 | Document Version and Date | V. 01 2021-06-15 |
 | Associated Documents | Technical Document for Winter Weather Index for Winter Weather Index for Aircrafts with the de-icing systems |
@@ -12,7 +12,7 @@
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Index for Winter Weather Index for Aircrafts with the de-icing systems** |
+| Product Name | **Winter Weather Index for Aircrafts with the de-icing systems** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -20,7 +20,7 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for Winter Weather Index for Aircrafts with the de icing systems, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de-icing systems. 
+Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for Aircrafts with the de-icing systems, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de-icing systems. 
 
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
@@ -59,7 +59,7 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 Figure 2. Map example of a Winter Weather Index for Aircrafts with the de-icing systems 
 
 
-![image](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
+![WW Index to a point](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
 
 Figure 3. Point forecast example of a Winter Weather Index 
 
@@ -68,8 +68,8 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Technical Document for Winter Weather Index for Aircrafts with the de icing systems** |
-| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for Aircrafts with the de icing systems in some working platforms |
+| Document Name | **Technical Document for Winter Weather Index for Aircrafts with the de-icing systems** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for Aircrafts with the de-icing systems in some working platforms |
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
 | Document Version and Date | V.01 2021-06-15|
@@ -86,7 +86,7 @@ Figure 3. Point forecast example of a Winter Weather Index
 
 
 ### 1. Product Summary 
-Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for Aircrafts with the de icing systems is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de-icing systems.
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for Aircrafts with the de-icing systems is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for aircrafts with the de-icing systems.
   
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
