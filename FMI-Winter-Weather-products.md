@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/79456363/122365067-07880a00-cf63-11eb-806a-6764264726f7.png)
 FMI Winter Weather products are SWIM products that are developed in SDM program for aviation services.
 
 ### Precipitation Type Ensemble Forecast
