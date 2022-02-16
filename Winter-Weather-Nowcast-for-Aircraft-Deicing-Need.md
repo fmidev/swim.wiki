@@ -55,7 +55,7 @@ Winter Weather Nowcast for De-Icing Need is post-processed information from ECMW
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 
-![image](https://user-images.githubusercontent.com/79456363/122215728-3abf9000-ceb4-11eb-860b-ebbfc92fa080.png)
+![image]xxxxx
 
 Figure 2. Map example of a Winter Weather Nowcast for De-Icing Need
 
