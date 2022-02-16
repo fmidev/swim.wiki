@@ -21,18 +21,18 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Index for General Aviation and Helicopters, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters. 
+Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Nowcast for Aircraft De-Icing Need, is a nowcast-type forecast of aircraft de-icing needs in the coming hours. 
 
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Winter Weather Index across Europe, the product is intended to allow user to identify areas of icing conditions. It is also possible to get forecast only to a single point like an airport. The product has three categories of severity of icing - light, moderate and heavy. The forecast and validity times ranging from 0 out to 168 hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of icing for general aviation and helicopters. 
-The effecting conditions for icing are described below
+Through providing a single view of Winter Weather Nowcast for Aircraft De-Icing Need across Europe, the product is intended to allow user to identify areas of icing conditions and where de-icing is needed. It is also possible to get forecast only to a single point like an airport. The product has four categories of severity of de-icing need - No need, light need, moderate need and severe need. The forecast and validity times ranging from zero to three hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of de-icing need. 
+The effecting conditions for de-icing need are described below
 * Precipitation type
-* Snowfall intensity
-* Freezing rain intensity
+* Precipitation intensity
 * Visibility
-* Cloud base
+* Temperature
+* Relative humidity
 
 ### 3. Product Audience and Users
 Winterly weather can be a show blocker in airport activities. It is important for airport maintenance and air traffic control to know about winter weather conditions in order to be able to schedule right kind activities in right time. Flight planners can also benefit from this kind of weather information, when they know beforehand if they need to reserve extra time for necessary activities due to icing weather.  The information can also be used by Air Traffic Management by enabling them to better anticipate potential constraints and anticipate traffic flow, enhancing predictability.
@@ -46,10 +46,10 @@ The product covers the area between 22.00° N to 70.00° N and 25.00° W to 45.0
 
 Figure 1. The data coverage area
 #### **Timesteps**
-Winter Weather Index -forecast time step is one hour, length of the forecast is 168 hours and forecast will update twice a day.
+Winter Weather Nowcast for De-Icing Need time step is 15 minutes, length of the forecast is three hours and forecast will update 15 minutes interval.
 
 ### 5. Product Data Source
-Winter Weather Index Forecast is post-processed information from ECMWF's model data. The FMI has developed the equations needed for post processing over the years.
+Winter Weather Nowcast for De-Icing Need is post-processed information from ECMWF's model data and European radar network (OPERA) information. The FMI has developed the needed algorithm over the years.
 
 ### 6. Product Examples
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
@@ -57,28 +57,28 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 ![image](https://user-images.githubusercontent.com/79456363/122215728-3abf9000-ceb4-11eb-860b-ebbfc92fa080.png)
 
-Figure 2. Map example of a Winter Weather Index for General Aviation and Helicopters Forecast
+Figure 2. Map example of a Winter Weather Nowcast for De-Icing Need
 
 
 ![image](https://user-images.githubusercontent.com/79456363/122206963-49a14500-ceaa-11eb-9b10-894a4a74d883.png)
 
-Figure 3. Point forecast example of a Winter Weather Index 
+Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Need
 
 
 ## Product Technical Document 
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Technical Document for Winter Weather Index for General Aviation and Helicopters** |
-| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Index for General Aviation and Helicopters in some working platforms |
+| Document Name | **Technical Document for Winter Weather Nowcast for De-Icing Need** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Nowcast for De-Icing Need in some working platforms |
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
-| Document Version and Date | V.01 2021-06-15|
-| Associated Documents | Product Description Document for Winter Weather Index for Aircrafts with the de‐icing systems |
+| Document Version and Date | V.01 2022-03-01|
+| Associated Documents | Product Description Document for Winter Weather Nowcast for De-Icing Need |
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Index for General Aviation and Helicopters** |
+| Product Name | **Winter Weather Nowcast for De-Icing Need** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
