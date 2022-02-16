@@ -60,7 +60,7 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 Figure 2. Map example of a Winter Weather Nowcast for De-Icing Need
 
 
-![image](https://user-images.githubusercontent.com/79456363/154256041-0642582d-c515-4196-a1e8-33a14f4e2365.png)
+![image](https://user-images.githubusercontent.com/79456363/154256417-7a6e03a6-53e8-48ab-b887-042174942601.png)
 
 Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Need
 
