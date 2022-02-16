@@ -26,7 +26,7 @@ Finland is famous for its capability to operate airports throughout the year wit
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Winter Weather Nowcast for Aircraft De-Icing Need across Europe, the product is intended to allow user to identify areas of icing conditions and where de-icing is needed. It is also possible to get forecast only to a single point like an airport. The product has four categories of severity of de-icing need - No need, light need, moderate need and severe need. The forecast and validity times ranging from zero to three hours ahed. The forecast consists of numerical values arranged on a regular latitude/longitude grid and it indicate the severity of de-icing need. 
+Through providing a single view of Winter Weather Nowcast for Aircraft De-Icing Need across Europe, the product is intended to allow user to identify areas of icing conditions and where de-icing is needed. It is also possible to get forecast only to a single point like an airport. The product has four categories of severity of de-icing need - No need, Light need, Moderate need and Severe need. The forecast and validity times ranging from zero to three hours ahed. The forecast consists of numerical values (percentage) arranged on a regular latitude/longitude grid and it indicate the severity of de-icing need. 
 The effecting conditions for de-icing need are described below
 * Precipitation type
 * Precipitation intensity
@@ -87,26 +87,27 @@ Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Need
 
 
 ### 1. Product Summary 
-Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Index for General Aviation and Helicopters is forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters.
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Nowcast for De-Icing Need is a nowcast-type forecast of aircraft de-icing needs in the coming hours. .
   
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Product Filenames, Attributes, File Sizes and Frequencies
 
-* Access URL for the product over on area forecast: https://data.fmi.fi/fmi-apikey/APIKEY/download?producer=wwi&timestep=data&param=TopLinkIndex3&format=GRIB2
-* Access URL for the product to a point forecast: https://data.fmi.fi/fmi-apikey/APIKEY/timeseries?producer=wwi&param=TopLinkIndex3,latitude,longitude,utctime&latlon=62,24&format=json&timestep=data&starttime=data&endtime=data
+* Access URL for the product over on area forecast: https://data.fmi.fi/fmi-apikey/APIKEY/download?xxxxxxxxxx
+* Access URL for the product to a point forecast: https://data.fmi.fi/fmi-apikey/APIKEY/timeseries?param=utctime,DeIcingClass0Probability,DeIcingClass1Probability,DeIcingClass2Probability,DeIcingClass3Probability&timestep=data&producer=deicingweather&lonlat=XX,YY&format=wxml
+* Note that the user must set the apikey into the url at place APIKEY and latitude longitude information at place XX,YY
 * Approximate file size 80MB per model run. 
-* The model run is updated twice per day, at 00 UTC and 12 UTC.
+* The model run is updated 15 minutes interval.
 * The forecast will become available at approximately 09 and 21 EEST.
 
 ### 3. Product Formats and Conventions
 
 * Format is GRIB2
-* There are 168 time steps at 1h interval.
+* There are 12 time steps at 15 minutes interval.
 
 ### 4. Product Availability, History and Evolutions
 
-* The product is based on the ECMWF model, but the actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) post processing software. Note: these parameters do not have a GRIB2 id match.
+* The product is based on the ECMWF model and European radar network (OPERA) information. The actual parameters are created using [FMI HIMAN](https://github.com/fmidev/himan) post processing software. Note: these parameters do not have a GRIB2 id match.
 
 ### 5. Product Access and Archive
 
