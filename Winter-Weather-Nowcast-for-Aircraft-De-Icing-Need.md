@@ -3,17 +3,17 @@
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Product Description Document for Winter Weather Index for General Aviation and Helicopters** |
-| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter Weather Index forecast for general aviation and helicopters in aeronautical context |
+| Document Name | **Product Description Document for Winter Weather Nowcast for Aircraft De-Icing Need** |
+| Document Objectives | This document is intended to serve as quick overview of the product and some guidelines to be able to use Winter Weather Nowcast for Aircraft De-Icing Need in aeronautical context |
 | Document Provider | FMI |
-| Document Version and Date | V. 01 2021-06-15 |
-| Associated Documents | Technical Document for Winter Weather Index for General Aviation and Helicopters |
+| Document Version and Date | V. 01 2022-03-01 |
+| Associated Documents | Technical Document for Winter Weather Nowcast for Aircraft De-Icing Need |
 
 
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Index for General Aviation and Helicopters** |
+| Product Name | **Winter Weather Nowcast for Aircraft De-Icing Need** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
