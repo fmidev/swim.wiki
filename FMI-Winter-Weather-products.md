@@ -13,5 +13,5 @@ Winter Weather Index for Aircrafts with the de-icing systems, is a forecast for 
 ### [Winter Weather Index for General Aviation and Helicopters](https://github.com/fmidev/swim/wiki/Winter-Weather-Index-for-General-Aviation-and-Helicopters)
 Winter Weather Index for General Aviation and Helicopters, is a forecast for the potential impact of winter weather conditions on air traffic. Especially related to icing and need for de-icing for general aviation and helicopters.
 
-### [Winter Weather Nowcast for Aircraft De-Icing Need](https://github.com/fmidev/swim/wiki/Winter-Weather-Nowcast-for-Aircraft-De-Icing-Need) 
+### [Winter Weather Nowcast for Aircraft De-Icing Need](https://github.com/fmidev/swim/wiki/Winter-Weather-Nowcast-for-Aircraft-Deicing-Need) 
 Winter Weather Nowcast for Aircraft De-Icing Need over an area -service is a nowcast-type forecast of aircraft de-icing needs before takeoff. It is intended to air traffic planner, airport maintenance, air traffic control, airlines and pilots to help and prepare for actions in Winter weather conditions.
