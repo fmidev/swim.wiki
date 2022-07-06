@@ -21,12 +21,12 @@
 | Product Feedback and Contact | ilmailu@fmi.fi |
 
 ### 1. Product Summary 
-Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Nowcast for Aircraft De-Icing Need, is a nowcast-type forecast of aircraft de-icing needs in the coming hours. 
+Finland is famous for its capability to operate airports throughout the year without disruptions due to weather. One of the key factors behind this achievement is FMI’s long experience on winter weather forecasting. FMI has now developed a family of Winter Weather forecast products. A member of this family, Winter Weather Nowcast for Aircraft De-Icing Needs, is a nowcast-type forecast of aircraft de-icing needs in the coming hours. 
 
 Extremely beneficial, easily interpretable forecast for users across Europe, especially to support airport maintenance and ATM operations. The information is available in grid files as well as point data and it’s provided via a Yellow Profile SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
 ### 2. Purpose/Intended Use of the Product and Recommendations
-Through providing a single view of Winter Weather Nowcast for Aircraft De-Icing Need across Europe, the product is intended to allow user to identify areas of icing conditions and where de-icing is needed. It is also possible to get forecast only to a single point like an airport. The product has four categories of severity of de-icing need - No need, Light need, Moderate need and Severe need. The forecast and validity times ranging from zero to three hours ahed. The forecast consists of numerical values (percentage) arranged on a regular latitude/longitude grid and it indicate the severity of de-icing need. 
+Through providing a single view of Winter Weather Nowcast for Aircraft De-Icing Needs across Europe, the product is intended to allow user to identify areas of icing conditions and where de-icing is needed. It is also possible to get forecast only to a single point like an airport. The product has four categories of severity of de-icing need - No need, Light need, Moderate need and Severe need. The forecast and validity times ranging from zero to three hours ahed. The forecast consists of numerical values (percentage) arranged on a regular latitude/longitude grid and it indicate the severity of de-icing needs. 
 The effecting conditions for de-icing need are described below
 * Precipitation type
 * Precipitation intensity
@@ -49,7 +49,7 @@ Figure 1. The data coverage area
 Winter Weather Nowcast for De-Icing Need time step is 15 minutes, length of the forecast is three hours and forecast will update 15 minutes interval.
 
 ### 5. Product Data Source
-Winter Weather Nowcast for De-Icing Need is post-processed information from ECMWF's model data and European radar network (OPERA) information. The FMI has developed the needed algorithm over the years.
+Winter Weather Nowcast for De-Icing Needs is post-processed information from ECMWF's model data and European radar network (OPERA) information. The FMI has developed the needed algorithm over the years.
 
 ### 6. Product Examples
 Examples of a forecast from the product is shown in Figure 2 and Figure 3
@@ -57,28 +57,28 @@ Examples of a forecast from the product is shown in Figure 2 and Figure 3
 
 ![image]xxxxx
 
-Figure 2. Map example of a Winter Weather Nowcast for De-Icing Need
+Figure 2. Map example of a Winter Weather Nowcast for De-Icing Needs
 
 
 ![image](https://user-images.githubusercontent.com/79456363/154283016-c42adfdb-ff36-4672-931e-7376d89660c2.png)
 
-Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Need
+Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Needs
 
 
 ## Product Technical Document 
 
 | Information category | Description |
 | --- | --- |
-| Document Name | **Technical Document for Winter Weather Nowcast for De-Icing Need** |
-| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Nowcast for De-Icing Need in some working platforms |
+| Document Name | **Technical Document for Winter Weather Nowcast for De-Icing Needs** |
+| Document Objectives | This document provides the information needed to set-up the integration of the Winter Weather Nowcast for De-Icing Needs in some working platforms |
 | Document Targeted Readers | Technical IT services or users that will do the installation of the system |
 | Document Provider | FMI |
 | Document Version and Date | V.01 2022-03-01|
-| Associated Documents | Product Description Document for Winter Weather Nowcast for De-Icing Need |
+| Associated Documents | Product Description Document for Winter Weather Nowcast for De-Icing Needs |
 
 | Information category | Description |
 | --- | --- |
-| Product Name | **Winter Weather Nowcast for De-Icing Need** |
+| Product Name | **Winter Weather Nowcast for De-Icing Needs** |
 | Product Development Project | SESAR-IP068 |
 | Product Application Domain | Weather Hazard for Aviation |
 | Product Status | Forecast |
@@ -87,7 +87,7 @@ Figure 3. Point forecast example of a Winter Weather Nowcast for De-Icing Need
 
 
 ### 1. Product Summary 
-Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Nowcast for De-Icing Need is a nowcast-type forecast of aircraft de-icing needs in the coming hours. .
+Finland is famous of its capability to operate airports without breaks due to weather hazards all around year and one vital factor for this result is FMI's long experience in wintery weather forecasting. FMI has now developed a family of Winter Weather forecast products.  Winter Weather Nowcast for De-Icing Needs is a nowcast-type forecast of aircraft de-icing needs in the coming hours. .
   
 This product is easy to interpret for the users across European Airport maintenance and it will also deliver benefits airspace management including. Gridded files and if desired also point forecasts are available via a Yellow Profile Light SWIM compliant HTTP endpoint enabling interoperability with other aviation systems.
 
