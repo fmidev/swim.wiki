@@ -41,7 +41,7 @@ Winterly weather can be a show blocker in airport activities. It is important fo
 The product covers the area between 22.00° N to 70.00° N and 25.00° W to 45.00° E, with a horizontal resolution 16 km x 16 km. This includes Europe and Part of North Atlantic and northern Africa. The data coverage area is illustrated in Figure 1.
 
 
-![Data coverage area](https://user-images.githubusercontent.com/79456363/111999119-57eaf980-8b25-11eb-8858-cb9a5234d4be.jpg)
+![Data coverage area](https://user-images.githubusercontent.com/79456363/217167137-788d7546-2bd0-4bf5-9af4-24c4b96bbce8.png)
 
 Figure 1. The data coverage area
 #### **Timesteps**
