@@ -1,6 +1,8 @@
 ![image](https://user-images.githubusercontent.com/79456363/122365067-07880a00-cf63-11eb-806a-6764264726f7.png)
 
 FMI Winter Weather products are SWIM products that are developed in SDM program for aviation services.
+![eu_co_funded_rgb_en](https://github.com/user-attachments/assets/8f3e9459-53a5-4ded-bbae-d95844e701e9)
+![SESAR_Deployment_Manager_Logo_CMYK](https://github.com/user-attachments/assets/392bbf13-892e-4f6e-87db-966c0788720e)
 
 ### [Precipitation Type Ensemble Forecast](https://github.com/fmidev/swim/wiki/Precipitation-Type-Ensemble-Forecast)
 Winter Weather Precipitation Type, is an ensemble forecast for precipitation type over Europe at the surface level. In addition to the probability of precipitation, it also includes forecasts on the probability of the type of the precipitation.
